@@ -1,10 +1,6 @@
 <p align="center">
-  <img src="logo.png" width="96" alt="ZETA MIRROR" />
+  <img src="banner.svg" width="100%" alt="ZETA MIRROR: 수많은 캐릭터를 만나온 당신, 이제 당신이라는 캐릭터를 만날 시간." />
 </p>
-
-<h1 align="center">ZETA MIRROR</h1>
-
-<p align="center"><b>수많은 캐릭터를 만나온 당신, 이제 당신이라는 캐릭터를 만날 시간.</b></p>
 
 제타에서 캐릭터와 나눈 채팅으로 **나의 플레이 성향(ZBTI)** 을 찾고, 그 성향을 닮은 **나만의 아바타**를 다듬어 **다시 대화(Mirror Chat)** 하는 크롬 확장 프로그램입니다.
 
